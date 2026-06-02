@@ -1,0 +1,5 @@
+# Dependencias de Node
+node_modules/
+
+# Filtraciones de system prompts descargadas (no forman parte del proyecto)
+system_prompts_leaks/

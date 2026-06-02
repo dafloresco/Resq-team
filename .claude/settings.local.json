@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(cd /tmp)",
+      "Bash(curl -s -L -o off1.jpg \"https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=600&q=80\")",
+      "Bash(curl -s -L -o off2.jpg \"https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=600&q=80\")",
+      "Bash(curl -s -L -o off3.jpg \"https://images.unsplash.com/photo-1547744152-14d985cb937f?w=600&q=80\")",
+      "Bash(mkdir -p .tmp_img)",
+      "Bash(curl -s -L -o .tmp_img/off1.jpg \"https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=600&q=80\")",
+      "Bash(curl -s -L -o .tmp_img/off2.jpg \"https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=600&q=80\")",
+      "Bash(curl -s -L -o .tmp_img/off3.jpg \"https://images.unsplash.com/photo-1547744152-14d985cb937f?w=600&q=80\")",
+      "Bash(php --version)",
+      "WebFetch(domain:resq-team.com)",
+      "WebSearch",
+      "Bash(curl -s -L --max-time 20 \"https://resq-team.com/\")",
+      "Bash(node -e ' *)",
+      "Bash(git init *)",
+      "Bash(git config *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ]
+  }
+}

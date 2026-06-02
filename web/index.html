@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>RESQ-TEAM | Rescate y respuesta a emergencias en terreno hostil</title>
+  <meta name="description" content="RESQ-TEAM: equipo profesional de rescate, atención médica en sitio y respuesta rápida en eventos off-road y zonas de difícil acceso. Lima, Perú. Disponibles 24/7." />
+  <meta name="keywords" content="rescate, emergencias, atención médica, off-road, terreno hostil, respuesta rápida, Lima, Perú, RESQ-TEAM" />
+  <meta name="theme-color" content="#0d0d0f" />
+  <link rel="canonical" href="https://resq-team.com/" />
+
+  <!-- Favicon (icono de la pestaña del navegador) -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="favicon.svg" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="RESQ-TEAM | Rescate y respuesta a emergencias" />
+  <meta property="og:description" content="Corremos hacia el peligro para que otros regresen a salvo. Rescate profesional, atención médica y respuesta rápida en condiciones extremas." />
+  <meta property="og:locale" content="es_PE" />
+  <meta property="og:url" content="https://resq-team.com/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1454942901704-3c44c11b2ad1?w=1200&q=80" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Datos estructurados (SEO local) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EmergencyService",
+    "name": "RESQ-TEAM",
+    "slogan": "Corremos hacia el peligro para que otros regresen a salvo.",
+    "description": "Equipo profesional de rescate, atención médica en sitio y respuesta rápida a emergencias en terreno hostil y eventos de alto riesgo.",
+    "url": "https://resq-team.com/",
+    "telephone": "+51993118532",
+    "email": "info@resq-team.com",
+    "areaServed": "PE",
+    "address": { "@type": "PostalAddress", "addressLocality": "Lima", "addressCountry": "PE" }
+  }
+  </script>
+</head>
+<body>
+  <!-- Barra de progreso de scroll -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ===== Barra de alerta superior ===== -->
+  <div class="topbar">
+    <span class="topbar__pulse" aria-hidden="true"></span>
+    Operativos 24/7 · Respuesta inmediata en emergencias
+    <a href="tel:+51993118532" class="topbar__link">+51 993 118 532</a>
+  </div>
+
+  <!-- ===== Header / Navegación ===== -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="RESQ-TEAM inicio">
+        <img class="logo__img" src="assets/images/cropped-Resq-Team-logo-1.png" alt="RESQ-TEAM logo" width="44" height="44" />
+        <span class="logo__text">RESQ<span>-TEAM</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <a href="#operaciones">Operaciones</a>
+        <a href="#mision">Misión</a>
+        <a href="#galeria">Galería</a>
+        <a href="#porque">Por qué nosotros</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#contacto" class="btn btn--primary nav__cta">Solicitar servicio</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <video class="hero__bg" id="heroBg" autoplay muted loop playsinline preload="metadata" poster="assets/images/Rescate.jpeg">
+        <source src="assets/videos/RT-live.mp4" type="video/mp4" />
+      </video>
+      <div class="hero__scrim"></div>
+      <div class="container hero__inner">
+        <p class="hero__eyebrow"><span class="dot" aria-hidden="true"></span> Rescate · Emergencias · Respuesta rápida</p>
+        <h1 class="hero__title">Corremos hacia el peligro<br /><span>para que otros regresen a salvo.</span></h1>
+        <p class="hero__sub">Equipo profesional de rescate y atención médica en sitio. Velocidad, precisión y compromiso en cada intervención, en el terreno más exigente.</p>
+        <div class="hero__actions">
+          <a href="#contacto" class="btn btn--primary btn--lg">Solicitar un equipo</a>
+          <a href="#operaciones" class="btn btn--ghost btn--lg">Ver operaciones</a>
+        </div>
+        <div class="hero__meta">
+          <span><strong>24/7</strong> Disponibilidad</span>
+          <span><strong>Lima, Perú</strong> Base de operaciones</span>
+          <span><strong>&lt; min</strong> Tiempo de respuesta</span>
+        </div>
+      </div>
+      <a href="#stats" class="hero__scroll" aria-label="Desplazarse hacia abajo"><span></span></a>
+    </section>
+
+    <!-- ===== Barra de estadísticas (contadores) ===== -->
+    <section class="stats" id="stats" aria-label="Cifras">
+      <div class="container stats__grid">
+        <div class="stat"><span class="stat__num" data-count="24" data-suffix="/7">0</span><span class="stat__label">Operativos todo el año</span></div>
+        <div class="stat"><span class="stat__num" data-count="100" data-prefix="+">0</span><span class="stat__label">Intervenciones realizadas</span></div>
+        <div class="stat"><span class="stat__num" data-count="15" data-prefix="+">0</span><span class="stat__label">Eventos de alto riesgo</span></div>
+        <div class="stat"><span class="stat__num" data-count="100" data-suffix="%">0</span><span class="stat__label">Enfoque en seguridad</span></div>
+      </div>
+    </section>
+
+    <!-- ===== Operaciones / Servicios ===== -->
+    <section class="section" id="operaciones">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow">Lo que hacemos</p>
+          <h2 class="section__title">Operaciones</h2>
+          <p class="section__lead">Intervenimos donde otros no pueden. Cada servicio está diseñado para condiciones extremas y respuesta inmediata.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/images/Toma-Rescate.jpeg" alt="Unidad de rescate desplegada en terreno hostil" loading="lazy" />
+              <span class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg>
+              </span>
+            </div>
+            <div class="card__body">
+              <h3>Rescate en terreno hostil</h3>
+              <p>Operaciones en montaña, zonas de difícil acceso y entornos extremos con equipamiento especializado y personal entrenado.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/images/Equipo-RT.jpeg" alt="Equipo RESQ-TEAM con material médico de emergencia" loading="lazy" />
+              <span class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+              </span>
+            </div>
+            <div class="card__body">
+              <h3>Atención médica en sitio</h3>
+              <p>Estabilización y soporte vital inmediato en el lugar del incidente, antes y durante la evacuación del paciente.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/images/GRacing-scaled.jpeg" alt="Cobertura en competencia off-road" loading="lazy" />
+              <span class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M5 17H3v-4l2-5h9l4 5v4h-2M9 17h6"/></svg>
+              </span>
+            </div>
+            <div class="card__body">
+              <h3>Eventos off-road y alto riesgo</h3>
+              <p>Cobertura integral en competencias off-road y eventos de riesgo: prevención, monitoreo y respuesta rápida en pista.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/images/Rescate.jpeg" alt="Unidad de respuesta rápida lista al amanecer" loading="lazy" />
+              <span class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>
+              </span>
+            </div>
+            <div class="card__body">
+              <h3>Protocolos de respuesta rápida</h3>
+              <p>Planes de contingencia y protocolos probados para activar al equipo y actuar en minutos bajo condiciones críticas.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Reel / Carrusel ===== -->
+    <section class="section section--alt" id="reel">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow">Nuestro día a día</p>
+          <h2 class="section__title">RESQ-TEAM en acción</h2>
+          <p class="section__lead">Un recorrido por nuestras operaciones, eventos y equipo.</p>
+        </header>
+
+        <div class="carousel" id="carousel" aria-roledescription="carrusel">
+          <div class="carousel__track" id="carouselTrack">
+            <figure class="slide">
+              <img src="assets/images/Rescate.jpeg" alt="Unidad de rescate al amanecer" loading="lazy" />
+              <figcaption>Unidad de rescate lista antes del amanecer.</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="assets/images/Toma-Rescate.jpeg" alt="Despliegue en terreno off-road" loading="lazy" />
+              <figcaption>Despliegue y base de operaciones en terreno off-road.</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="assets/images/Equipo-RT.jpeg" alt="Equipo RESQ-TEAM en evento" loading="lazy" />
+              <figcaption>Nuestro equipo cubriendo un evento de alto riesgo.</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="assets/images/GRacing-scaled.jpeg" alt="Cobertura en competencia off-road" loading="lazy" />
+              <figcaption>Vigilancia y respuesta en competencia off-road.</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="assets/images/Freestyle.jpeg" alt="Compromiso con la comunidad" loading="lazy" />
+              <figcaption>Cerca de la comunidad y de los más pequeños.</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="assets/images/CaminosInca.jpg" alt="Operaciones en ruta" loading="lazy" />
+              <figcaption>Operaciones y acompañamiento en ruta.</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="assets/images/Viajeros.jpeg" alt="Apoyo a viajeros y expediciones" loading="lazy" />
+              <figcaption>Apoyo a viajeros y expediciones.</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="assets/images/Family-RT.jpg" alt="Familia RESQ-TEAM" loading="lazy" />
+              <figcaption>La familia RESQ-TEAM.</figcaption>
+            </figure>
+          </div>
+
+          <button class="carousel__btn carousel__prev" id="carPrev" aria-label="Anterior">&#8249;</button>
+          <button class="carousel__btn carousel__next" id="carNext" aria-label="Siguiente">&#8250;</button>
+          <div class="carousel__dots" id="carDots" role="tablist" aria-label="Ir a diapositiva"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Misión (con imagen) ===== -->
+    <section class="section section--mission" id="mision">
+      <div class="container mission">
+        <div class="mission__media">
+          <img src="assets/images/GRacing-scaled.jpeg" alt="Miembro de RESQ-TEAM supervisando una operación" loading="lazy" />
+          <blockquote class="mission__quote">
+            <span aria-hidden="true">“</span>
+            Corremos hacia el peligro para que otros regresen a salvo.
+            <cite>— RESQ-TEAM</cite>
+          </blockquote>
+        </div>
+        <div class="mission__content">
+          <p class="section__eyebrow">Misión y compromiso</p>
+          <h2 class="section__title">Cada segundo cuenta. Nosotros también.</h2>
+          <p>Existimos para llegar primero y actuar bien. Combinamos velocidad, precisión y un compromiso absoluto con la vida de las personas que dependen de nosotros en sus peores momentos.</p>
+          <ul class="checklist">
+            <li><strong>Velocidad:</strong> activación y despliegue en el menor tiempo posible.</li>
+            <li><strong>Precisión:</strong> procedimientos claros y equipo entrenado para no fallar.</li>
+            <li><strong>Compromiso:</strong> nos quedamos hasta que todos regresen a salvo.</li>
+          </ul>
+          <a href="#contacto" class="btn btn--primary">Trabaja con nosotros</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Galería (con lightbox) ===== -->
+    <section class="section section--alt" id="galeria">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow">Equipo en acción</p>
+          <h2 class="section__title">Galería de operaciones</h2>
+          <p class="section__lead">Haz clic en cualquier imagen para verla en grande.</p>
+        </header>
+
+        <div class="gallery" id="gallery">
+          <button class="gallery__item" data-full="assets/images/Rescate.jpeg"><img src="assets/images/Rescate.jpeg" alt="Unidad RESCATE al atardecer" loading="lazy" /></button>
+          <button class="gallery__item" data-full="assets/images/WhatsApp-Image-2025-08-01-at-11.37.29-AM-1.jpeg"><img src="assets/images/WhatsApp-Image-2025-08-01-at-11.37.29-AM-1.jpeg" alt="Atención a piloto tras incidente off-road" loading="lazy" /></button>
+          <button class="gallery__item" data-full="assets/images/GRacing-scaled.jpeg"><img src="assets/images/GRacing-scaled.jpeg" alt="Supervisión en competencia off-road" loading="lazy" /></button>
+          <button class="gallery__item" data-full="assets/images/WhatsApp-Image-2025-08-01-at-12.25.28-PM.jpeg"><img src="assets/images/WhatsApp-Image-2025-08-01-at-12.25.28-PM.jpeg" alt="Atención médica en las dunas" loading="lazy" /></button>
+          <button class="gallery__item" data-full="assets/images/Equipo-RT.jpeg"><img src="assets/images/Equipo-RT.jpeg" alt="Equipo RESQ-TEAM en un evento" loading="lazy" /></button>
+          <button class="gallery__item" data-full="assets/images/WhatsApp-Image-2025-08-01-at-11.34.11-AM.jpeg"><img src="assets/images/WhatsApp-Image-2025-08-01-at-11.34.11-AM.jpeg" alt="Respuesta a vehículo de rally accidentado" loading="lazy" /></button>
+          <button class="gallery__item" data-full="assets/images/WhatsApp-Image-2025-08-01-at-11.30.57-AM.jpeg"><img src="assets/images/WhatsApp-Image-2025-08-01-at-11.30.57-AM.jpeg" alt="Unidad Rescate 1 en operación" loading="lazy" /></button>
+          <button class="gallery__item" data-full="assets/images/WhatsApp-Image-2025-08-01-at-12.34.39-PM.jpeg"><img src="assets/images/WhatsApp-Image-2025-08-01-at-12.34.39-PM.jpeg" alt="Unidad RESCATE desplegada" loading="lazy" /></button>
+          <button class="gallery__item" data-full="assets/images/WhatsApp-Image-2025-08-01-at-11.58.03-AM.jpeg"><img src="assets/images/WhatsApp-Image-2025-08-01-at-11.58.03-AM.jpeg" alt="Equipo RESQ-TEAM en evento" loading="lazy" /></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Instagram / Historias ===== -->
+    <section class="section" id="instagram">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow">Síguenos</p>
+          <h2 class="section__title">Historias de Instagram</h2>
+          <p class="section__lead">Toca una historia para verla aquí mismo. Síguenos en <a class="ig-handle" href="https://www.instagram.com/resq_team4/" target="_blank" rel="noopener">@resq_team4</a>.</p>
+        </header>
+
+        <div class="stories" id="stories">
+          <button class="story" data-reel="DOMcCKxETwt" aria-label="Ver reel 1">
+            <span class="story__ring"><span class="story__img" style="background-image:url('assets/images/Rescate.jpeg')"></span></span>
+            <span class="story__label">RESQ-TEAM</span>
+          </button>
+          <button class="story" data-reel="DQNt-AFES5k" aria-label="Ver reel 2">
+            <span class="story__ring"><span class="story__img" style="background-image:url('assets/images/Equipo-RT.jpeg')"></span></span>
+            <span class="story__label">En acción</span>
+          </button>
+          <a class="story story--follow" href="https://www.instagram.com/resq_team4/" target="_blank" rel="noopener" aria-label="Seguir en Instagram">
+            <span class="story__ring story__ring--plus">+</span>
+            <span class="story__label">Seguir</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Por qué nosotros ===== -->
+    <section class="section section--alt" id="porque" data-bg="alt">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow">Diferenciadores</p>
+          <h2 class="section__title">Por qué elegir RESQ-TEAM</h2>
+        </header>
+        <div class="features">
+          <div class="feature">
+            <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <h3>Personal entrenado</h3><p>Equipo con formación específica en rescate y emergencias médicas.</p>
+          </div>
+          <div class="feature">
+            <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 8.3 8 11 4.6-2.7 8-6 8-11V5l-8-3Z"/></svg></span>
+            <h3>Equipamiento especializado</h3><p>Material certificado para intervenir en condiciones extremas.</p>
+          </div>
+          <div class="feature">
+            <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <h3>Disponibilidad 24/7</h3><p>Listos para activarnos cualquier día, a cualquier hora.</p>
+          </div>
+          <div class="feature">
+            <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4ZM17 5h2a2 2 0 0 1 0 4M7 5H5a2 2 0 0 0 0 4"/></svg></span>
+            <h3>Experiencia en eventos</h3><p>Trayectoria en off-road y competencias de alto riesgo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Alianzas ===== -->
+    <section class="section section--alt" id="alianzas">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow">Confían y colaboran con nosotros</p>
+          <h2 class="section__title">Alianzas estratégicas</h2>
+        </header>
+        <div class="partners">
+          <a class="partner" href="https://www.securitytech.pe/" target="_blank" rel="noopener" aria-label="Visitar Security Tech"><img src="assets/images/Security-tech.jpeg" alt="Security Tech" loading="lazy" /></a>
+          <a class="partner" href="https://www.amkus.com/" target="_blank" rel="noopener" aria-label="Visitar Amkus Rescue Systems"><img src="assets/images/Amkus.png" alt="Amkus Rescue Systems" loading="lazy" /></a>
+        </div>
+
+        <div class="partner-video">
+          <video controls preload="metadata" poster="assets/images/Extintor.jpeg" playsinline>
+            <source src="assets/videos/Amkus-Recue-Systems.mp4" type="video/mp4" />
+            Tu navegador no soporta video.
+          </video>
+          <p class="partner-video__caption">Sistemas de rescate Amkus — equipamiento que utilizamos en nuestras operaciones.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Opiniones / Comentarios ===== -->
+    <section class="section" id="opiniones">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow">Lo que dicen de nosotros</p>
+          <h2 class="section__title">Opiniones y comentarios</h2>
+          <p class="section__lead">Comparte tu experiencia con RESQ-TEAM o lee lo que opinan otros.</p>
+        </header>
+
+        <div class="reviews">
+          <!-- Formulario de comentario -->
+          <form class="review-form" id="reviewForm" novalidate>
+            <h3>Deja tu comentario</h3>
+
+            <div class="field">
+              <label for="cName">Tu nombre</label>
+              <input type="text" id="cName" name="name" maxlength="80" required autocomplete="name" />
+            </div>
+
+            <div class="field">
+              <label id="ratingLabel">Valoración</label>
+              <div class="stars" id="starInput" role="radiogroup" aria-labelledby="ratingLabel">
+                <button type="button" class="star" data-value="1" aria-label="1 estrella">★</button>
+                <button type="button" class="star" data-value="2" aria-label="2 estrellas">★</button>
+                <button type="button" class="star" data-value="3" aria-label="3 estrellas">★</button>
+                <button type="button" class="star" data-value="4" aria-label="4 estrellas">★</button>
+                <button type="button" class="star" data-value="5" aria-label="5 estrellas">★</button>
+                <input type="hidden" id="cRating" name="rating" value="" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="cMessage">Tu comentario</label>
+              <textarea id="cMessage" name="message" rows="4" maxlength="1000" required></textarea>
+            </div>
+
+            <!-- Honeypot anti-spam (oculto para humanos) -->
+            <div class="hp" aria-hidden="true">
+              <label>No rellenar<input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--block">Publicar comentario</button>
+            <p class="form__note" id="reviewNote" role="status" aria-live="polite"></p>
+          </form>
+
+          <!-- Lista de comentarios -->
+          <div class="reviews__list" id="commentsList" aria-live="polite">
+            <p class="reviews__loading" id="commentsLoading">Cargando comentarios…</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ (acordeón interactivo) ===== -->
+    <section class="section section--alt" id="faq">
+      <div class="container faq">
+        <header class="section__head">
+          <p class="section__eyebrow">Preguntas frecuentes</p>
+          <h2 class="section__title">Resolvemos tus dudas</h2>
+        </header>
+        <div class="accordion" id="accordion">
+          <div class="accordion__item">
+            <button class="accordion__head" aria-expanded="false"><span>¿En qué zonas operan?</span><i aria-hidden="true"></i></button>
+            <div class="accordion__panel"><p>Tenemos base en Lima, Perú, y nos desplazamos a zonas de difícil acceso y eventos en todo el país según el requerimiento.</p></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__head" aria-expanded="false"><span>¿Cuál es el tiempo de respuesta?</span><i aria-hidden="true"></i></button>
+            <div class="accordion__panel"><p>Trabajamos con protocolos de activación inmediata. El tiempo concreto depende de la ubicación y el tipo de evento, pero priorizamos siempre la máxima rapidez.</p></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__head" aria-expanded="false"><span>¿Cubren eventos deportivos y off-road?</span><i aria-hidden="true"></i></button>
+            <div class="accordion__panel"><p>Sí. Ofrecemos cobertura integral para competencias off-road y eventos de alto riesgo, incluyendo prevención, monitoreo y respuesta en pista.</p></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__head" aria-expanded="false"><span>¿Cómo solicito un equipo?</span><i aria-hidden="true"></i></button>
+            <div class="accordion__panel"><p>Puedes llamarnos directamente, escribirnos por WhatsApp o completar el formulario de contacto. Te responderemos lo antes posible.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA banda ===== -->
+    <section class="cta-band">
+      <div class="container cta-band__inner">
+        <div>
+          <h2>¿Tienes una emergencia o un evento que cubrir?</h2>
+          <p>Habla con nuestro equipo ahora mismo.</p>
+        </div>
+        <div class="cta-band__actions">
+          <a href="tel:+51993118532" class="btn btn--light btn--lg">Llamar ahora</a>
+          <a href="#contacto" class="btn btn--ghost btn--lg">Escribir</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contacto ===== -->
+    <section class="section section--contact" id="contacto">
+      <div class="container contact">
+        <div class="contact__info">
+          <p class="section__eyebrow">Contacto</p>
+          <h2 class="section__title">¿Necesitas un equipo de rescate?</h2>
+          <p>Cuéntanos qué necesitas y te respondemos lo antes posible. En una emergencia, llámanos directamente.</p>
+          <ul class="contact__list">
+            <li>
+              <span class="contact__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+              <span><strong>Ubicación</strong><br />Lima, Perú</span>
+            </li>
+            <li>
+              <span class="contact__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span>
+              <span><strong>Teléfono</strong><br /><a href="tel:+51993118532">+51 993 118 532</a></span>
+            </li>
+            <li>
+              <span class="contact__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+              <span><strong>Email</strong><br /><a href="mailto:info@resq-team.com">info@resq-team.com</a></span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email" />
+          </div>
+          <div class="field">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" autocomplete="tel" />
+          </div>
+          <div class="field">
+            <label for="mensaje">¿Qué servicio necesitas?</label>
+            <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+          </div>
+          <div class="hp" aria-hidden="true">
+            <label>No rellenar<input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block btn--lg">Enviar solicitud</button>
+          <p class="form__note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="logo logo--footer">
+        <img class="logo__img" src="assets/images/cropped-Resq-Team-logo-1.png" alt="RESQ-TEAM logo" width="40" height="40" />
+        <span class="logo__text">RESQ<span>-TEAM</span></span>
+      </div>
+      <p class="footer__tag">Corremos hacia el peligro para que otros regresen a salvo.</p>
+      <nav class="footer__nav" aria-label="Pie de página">
+        <a href="#operaciones">Operaciones</a>
+        <a href="#galeria">Galería</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <!-- Redes sociales. Reemplaza los href="#" por las URLs reales de tus perfiles. -->
+      <div class="socials" aria-label="Redes sociales">
+        <a href="https://wa.me/51993118532" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+          <svg viewBox="0 0 32 32" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.6c0 2.5.7 4.8 1.9 6.8L3 29l6.8-2.2c1.9 1 4 1.6 6.2 1.6 7 0 12.6-5.6 12.6-12.6S23 3 16 3zm5.7 15c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.4-.6.1-.2 0-.4 0-.6s-.7-1.7-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.1 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/resq_team4/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+        </a>
+      </div>
+
+      <p class="footer__visits" id="visitsBox">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+        <span id="visitCount">—</span> visitas
+      </p>
+      <p class="footer__copy">© <span id="year"></span> RESQ-TEAM · Lima, Perú · Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ===== Botón flotante WhatsApp ===== -->
+  <a href="https://wa.me/51993118532?text=Hola%20RESQ-TEAM%2C%20necesito%20informaci%C3%B3n%20sobre%20sus%20servicios"
+     class="whatsapp-float" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.6c0 2.5.7 4.8 1.9 6.8L3 29l6.8-2.2c1.9 1 4 1.6 6.2 1.6 7 0 12.6-5.6 12.6-12.6S23 3 16 3zm0 22.8c-2 0-3.8-.5-5.4-1.5l-.4-.2-4 1.3 1.3-3.9-.3-.4a10.3 10.3 0 0 1-1.6-5.5c0-5.7 4.7-10.4 10.4-10.4s10.4 4.7 10.4 10.4-4.7 10.6-10.4 10.6zm5.7-7.8c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.4-.6.1-.2 0-.4 0-.6s-.7-1.7-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.1 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/></svg>
+  </a>
+
+  <!-- ===== Lightbox ===== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Imagen ampliada">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Cerrar">&times;</button>
+    <button class="lightbox__nav lightbox__prev" id="lightboxPrev" aria-label="Anterior">&#8249;</button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="" />
+    <button class="lightbox__nav lightbox__next" id="lightboxNext" aria-label="Siguiente">&#8250;</button>
+  </div>
+
+  <!-- ===== Visor de historias (Instagram reels) ===== -->
+  <div class="story-viewer" id="storyViewer" aria-hidden="true" role="dialog" aria-label="Historia de Instagram">
+    <button class="story-viewer__close" id="storyClose" aria-label="Cerrar">&times;</button>
+    <button class="story-viewer__nav story-viewer__prev" id="storyPrev" aria-label="Anterior">&#8249;</button>
+    <div class="story-viewer__frame">
+      <iframe id="storyFrame" title="Reel de Instagram" src="" allow="autoplay; encrypted-media; clipboard-write; picture-in-picture" allowtransparency="true" frameborder="0" scrolling="no" loading="lazy"></iframe>
+    </div>
+    <button class="story-viewer__nav story-viewer__next" id="storyNext" aria-label="Siguiente">&#8250;</button>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
