@@ -6,3 +6,6 @@ system_prompts_leaks/
 
 # Configuración local de Claude Code (específica de la máquina)
 .claude/settings.local.json
+
+# Paquetes generados para previsualización/envío
+*.zip

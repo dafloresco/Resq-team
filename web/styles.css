@@ -392,6 +392,18 @@ h1, h2, h3 { font-family: "Barlow Condensed", "Inter", sans-serif; line-height: 
 .lightbox__prev { left: 18px; } .lightbox__next { right: 18px; }
 .lightbox__close:hover, .lightbox__nav:hover { background: var(--red); }
 
+/* ===== Pop-up de bienvenida (Instagram) ===== */
+.welcome { position: fixed; inset: 0; z-index: 220; display: none; align-items: center; justify-content: center; background: rgba(5,5,7,.9); padding: 20px; }
+.welcome.open { display: flex; }
+.welcome__box { position: relative; width: min(420px, 94vw); animation: zoomin .35s var(--ease); }
+.welcome__frame { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); }
+.welcome__frame iframe { width: 100%; height: min(74vh, 600px); border: 0; display: block; background: #fff; }
+.welcome__close { position: absolute; top: -14px; right: -14px; width: 40px; height: 40px; border-radius: 50%; border: 0; cursor: pointer; background: var(--red); color: #fff; font-size: 1.7rem; line-height: 1; box-shadow: var(--shadow); transition: background .2s; }
+.welcome__close:hover { background: var(--red-dark); }
+.welcome__cta { display: block; text-align: center; margin-top: 1rem; color: #fff; font-weight: 700; font-family: "Barlow Condensed", sans-serif; font-size: 1.2rem; letter-spacing: .5px; }
+.welcome__cta:hover { color: var(--red); }
+@media (max-width: 480px) { .welcome__close { top: 6px; right: 6px; } }
+
 /* ===== Animaciones de scroll ===== */
 .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
 .reveal.is-visible { opacity: 1; transform: none; }

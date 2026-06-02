@@ -130,6 +130,36 @@
     });
   });
 
+  /* --- Pop-up de bienvenida (publicación de Instagram) --- */
+  (function () {
+    var w = $("#welcome"), fr = $("#welcomeFrame"), btn = $("#welcomeClose");
+    if (!w || !fr) return;
+    var POST = "https://www.instagram.com/p/DY4sXAqAAoE/embed";
+
+    function open() {
+      fr.src = POST;
+      w.classList.add("open");
+      w.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    }
+    function close() {
+      w.classList.remove("open");
+      w.setAttribute("aria-hidden", "true");
+      fr.src = "";
+      document.body.style.overflow = "";
+    }
+
+    // Se muestra una vez por sesión, poco después de cargar la página.
+    if (!sessionStorage.getItem("rt_welcome")) {
+      setTimeout(function () { open(); sessionStorage.setItem("rt_welcome", "1"); }, 1200);
+    }
+    if (btn) btn.addEventListener("click", close);
+    w.addEventListener("click", function (e) { if (e.target === w) close(); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && w.classList.contains("open")) close();
+    });
+  })();
+
   /* --- Carrusel / Reel --- */
   (function () {
     var track = $("#carouselTrack");
